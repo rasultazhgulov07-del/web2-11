@@ -26,7 +26,10 @@ async function readAll() {
 
 async function writeAll(tasks) {
     await fs.mkdir(dataDirectory, { recursive: true });
-    await fs.writeFile(dataFile, JSON.stringify(tasks, null, 2) + '\n', 'utf8');
+    const tempFile = dataFile + '.tmp';
+
+    await fs.writeFile(tempFile, JSON.stringify(tasks, null, 2) + '\n', 'utf8');
+    await fs.rename(tempFile, dataFile);
 }
 
 // Queue file operations so two requests cannot overwrite each other's changes.
