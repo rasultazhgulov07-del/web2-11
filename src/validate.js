@@ -14,7 +14,7 @@ function validateTask(body, partial = false) {
     if (!Object.hasOwn(body, 'title')) {
         if (!partial) errors.push('title is required');
     } else if (typeof body.title !== 'string' || body.title.trim().length === 0 || body.title.length > 100) {
-        errors.push('title must be a non-empty string of 1-100 characters');
+        errors.push('invalid title must be a non-empty string of 1-100 characters');
     } else {
         task.title = body.title;
     }
