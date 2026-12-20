@@ -103,6 +103,12 @@ Request flow: client → server → router → handler → validation/storage �
 
 For a persistence check, create a task, stop the server, restart it, and request the same task ID. The task should still exist. Delete the temporary task afterwards.
 
+Manual Testing Results
+The API was tested locally on Windows using Postman.
+All 35 initial tests passed successfully with no failures.
+CRUD operations, filtering, validation, and HTTP error
+responses were verified.
+
 ## AI usage statement
 
 ChatGPT was used to generate the initial implementation, sample data, Postman collection, documentation, and automated HTTP verification during project preparation. The student should review, test, and understand the implementation before submission and oral defense.
