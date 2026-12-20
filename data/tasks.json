@@ -1,0 +1,43 @@
+[
+  {
+    "id": "929f1557-4b0b-4ab0-bc30-0c16ace4cbc5",
+    "title": "Prepare backend assignment",
+    "description": "Implement the Tasks API",
+    "status": "in-progress",
+    "dueDate": "2027-01-20",
+    "createdAt": "2026-12-20T07:57:31.031Z",
+    "updatedAt": "2026-12-20T07:57:31.031Z"
+  },
+  {
+    "id": "4f468d23-2861-45d0-9df4-c3855a01c5d1",
+    "title": "Review HTTP status codes",
+    "status": "todo",
+    "dueDate": "2027-01-21",
+    "createdAt": "2026-12-20T07:57:31.031Z",
+    "updatedAt": "2026-12-20T07:57:31.031Z"
+  },
+  {
+    "id": "fc465f00-a1fb-47ac-8103-fdbe0fbc47c9",
+    "title": "Create GitHub repository",
+    "description": "Set up version control",
+    "status": "todo",
+    "createdAt": "2026-12-20T07:57:31.031Z",
+    "updatedAt": "2026-12-20T07:57:31.031Z"
+  },
+  {
+    "id": "aba7aee5-a1e1-4378-a515-5c78296e86d0",
+    "title": "Install Node.js",
+    "status": "done",
+    "createdAt": "2026-12-20T07:57:31.031Z",
+    "updatedAt": "2026-12-20T07:57:31.031Z"
+  },
+  {
+    "id": "c194b189-aa0d-42d7-a122-241ff31bff6b",
+    "title": "Practice Postman requests",
+    "description": "Test CRUD operations",
+    "status": "in-progress",
+    "dueDate": "2027-01-22",
+    "createdAt": "2026-12-20T07:57:31.031Z",
+    "updatedAt": "2026-12-20T07:57:31.031Z"
+  }
+]
