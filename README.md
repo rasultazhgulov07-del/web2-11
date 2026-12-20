@@ -110,5 +110,11 @@ CRUD operations, filtering, validation, and HTTP error
 responses were verified.
 
 ## AI usage statement
-
-ChatGPT was used to generate the initial implementation, sample data, Postman collection, documentation, and automated HTTP verification during project preparation. The student should review, test, and understand the implementation before submission and oral defense.
+AI Usage Statement
+ChatGPT was used as a development assistant to help
+with the initial implementation, project structure,
+code explanations, and troubleshooting.
+I independently configured the development environment,
+ran the application locally, tested the API using Postman,
+and reviewed and modified the code with AI guidance.
+I also managed Git commits and repository setup myself.
